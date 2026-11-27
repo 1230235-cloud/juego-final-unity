@@ -35,3 +35,10 @@ La interfaz está construida sobre un `Canvas` escalable con recursos de estilo 
   1. **Menú Principal (`PanelMenuPrincipal`):** Botones enmarcados (*Jugar*, *Salir*) sobre fondo texturizado.
   2. **Configuración y Quiz (`PanelConfiguration` / `PanelQuizActivo`):** Sliders, campos de entrada y botones de opción múltiple (`A`, `B`, `C`) junto con indicadores en tiempo real de puntuación (`Txt_Score`), vidas (`Txt_Vidas`) y temporizador (`Txt_Temporizador`).
   3. **Pantalla de Derrota (`PanelGameOver`):** Estandarte rojo centralizado con mensaje de estado y botón de acción directa (`Btn_Reiniciar`).
+---
+
+## Capturas del Proyecto
+
+![Torreta y proyectil en primera persona](media/01-torreta-fp.png)
+![Pasillos e iluminación URP del laberinto](media/02-pasillo-laberinto.png)
+![Pantalla de derrota Has Muerto](media/03-pantalla-derrota.png)
